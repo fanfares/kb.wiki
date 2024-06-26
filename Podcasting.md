@@ -13,3 +13,7 @@ Podcast 2.0 is an initiative to modernize and enhance the podcasting ecosystem. 
 # Other Podcast 2.0 Apps
 
 https://podcastindex.org/apps
+
+# APIs
+
+https://podcastindex-org.github.io/docs-api
