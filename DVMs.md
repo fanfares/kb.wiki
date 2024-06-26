@@ -11,6 +11,6 @@ If you are new to DVMs, grokking these resources in order will be helpful:
 
 ### Building DVMs
 
-- Coracle has a DVM framework called Nikabrik: https://github.com/coracle-social/nikabrik
+- Coracle has a DVM framework called Nikabrik: https://github.com/coracle-social/nikabrik UPDATE: Moved into Welshman https://github.com/coracle-social/welshman
 - Flim is an example DVM deployed with Nikabrik as a dependency: https://github.com/coracle-social/flim
   - from hodlbod: "see flim as an example. nikabrik can be imported then initialized with one or more handlers. no need to bind to sockets or anything, since it's all listening on relays"
