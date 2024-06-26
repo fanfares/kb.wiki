@@ -1,1 +1,1 @@
-Welcome to the kb wiki!
+See sidebar for topics.
