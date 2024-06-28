@@ -9,11 +9,14 @@ Podcast 2.0 is an initiative to modernize and enhance the podcasting ecosystem. 
 7. Decentralization: Reduces reliance on centralized platforms and directories.
 8. Bitcoin integration: Facilitates micropayments using Bitcoin's Lightning Network.
 
+# Spec
 
-# Other Podcast 2.0 Apps
-
-https://podcastindex.org/apps
+https://podcasting2.org/podcast-namespace
 
 # APIs
 
 https://podcastindex-org.github.io/docs-api
+
+# Other Podcast 2.0 Apps
+
+https://podcastindex.org/apps
